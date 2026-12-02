@@ -1,3 +1,6 @@
 NEFT
 RTGS
 UPI
+
+International pay
+Apple Pay
